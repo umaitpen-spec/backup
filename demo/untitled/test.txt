@@ -1,0 +1,6 @@
+5 Types of Authendication
+1.SSO
+2.Oauth
+3. Session
+4. cookies
+5. JWT

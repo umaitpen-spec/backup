@@ -1,0 +1,7 @@
+5 Types of Authendicationtest line
+1.SSOtest line
+2.Oauthtest line
+3. Sessiontest line
+4. cookiestest line
+5. JWTtest line
+test line

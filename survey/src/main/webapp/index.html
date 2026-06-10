@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Can You Survive ZSGS?</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background: linear-gradient(to right,#141e30,#243b55);
+            color:white;
+            text-align:center;
+            padding-top:40px;
+        }
+
+        .box{
+            width:400px;
+            margin:auto;
+            background:white;
+            color:black;
+            padding:25px;
+            border-radius:15px;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+            border-radius:8px;
+            border:1px solid gray;
+        }
+
+        button{
+            padding:12px 25px;
+            background:#243b55;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#141e30;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1> Can You Survive ZSGS? </h1>
+
+    <div class="box">
+
+        <form action="/survival" method="post">
+
+            <input type="number" name="coffee"
+                   placeholder="Cups of Tea/Coffee per day" required>
+
+            <input type="number" name="sleep"
+                   placeholder="Sleep hours" required>
+
+            <input type="number" name="backlog"
+                   placeholder="Assignment backlog count" required>
+
+            <input type="number" name="leetcode"
+                   placeholder="LeetCode problems solved" required>
+
+            <input type="number" name="assessment"
+                   placeholder="Problems solved in last assessment" required>
+
+            <button type="submit">
+                Calculate Survival %
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
